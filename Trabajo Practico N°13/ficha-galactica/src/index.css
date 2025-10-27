@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  background: #f5f7fb;
+  color: #111827;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+h3 {
+  margin: 6px 0;
+}
+label {
+  font-weight: 600;
+}
